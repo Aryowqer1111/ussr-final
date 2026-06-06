@@ -1,0 +1,6 @@
+{
+  "name": "USSR: Politburo Simulator",
+  "description": "A political simulator of the Soviet nomenclature system. Manage your career, navigate factions, and influence the Politburo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
